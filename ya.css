@@ -1,0 +1,8 @@
+#skill img {
+    transition: 0.3s;
+}
+
+#skill img:hover {
+    transform: scale(1.1);
+}
+
